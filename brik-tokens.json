@@ -1,0 +1,105 @@
+{
+  "brand": {
+    "purple": "#49419A",
+    "purplePressed": "#3A3480",
+    "purpleSoft": "#6562AC",
+    "ocean": "#1E94D2",
+    "sky": "#2AACE3",
+    "cyan": "#33C4F2",
+    "ice": "#CDEAF7",
+    "teal": "#039ABA"
+  },
+  "products": {
+    "wifipam": "#1E94D2",
+    "brikpos": "#49419A",
+    "wififlix": "#087D84"
+  },
+  "neutral": {
+    "ink": "#1C1B33",
+    "body": "#45445E",
+    "muted": "#6B6B85",
+    "placeholder": "#9A9AB0",
+    "border": "#E4E7F5",
+    "borderStrong": "#D9DCEA",
+    "surface": "#FFFFFF",
+    "mist": "#F3F5FE"
+  },
+  "semantic": {
+    "success": [
+      "#087D84",
+      "#DFF3F1"
+    ],
+    "warning": [
+      "#8A5A0F",
+      "#FBF1DC"
+    ],
+    "danger": [
+      "#C2410C",
+      "#FBE9E1"
+    ],
+    "info": [
+      "#156A96",
+      "#E3F3FB"
+    ]
+  },
+  "chart": [
+    "#49419A",
+    "#1E94D2",
+    "#039ABA",
+    "#6562AC",
+    "#33C4F2",
+    "#CDEAF7"
+  ],
+  "space": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64
+  ],
+  "radius": {
+    "xs": "0 4px 4px 4px",
+    "md": "0 8px 8px 8px",
+    "lg": "0 12px 12px 12px",
+    "round": "0 50% 50% 50%"
+  },
+  "font": {
+    "family": "Inter",
+    "pageTitle": [
+      22,
+      600
+    ],
+    "cardTitle": [
+      16,
+      600
+    ],
+    "body": [
+      14,
+      400
+    ],
+    "small": [
+      13,
+      400
+    ],
+    "caption": [
+      12,
+      400
+    ],
+    "label": [
+      11,
+      500
+    ]
+  },
+  "control": {
+    "sm": 32,
+    "md": 40,
+    "lg": 48
+  },
+  "layout": {
+    "sidebar": 248,
+    "topbar": 72
+  }
+}

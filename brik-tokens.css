@@ -1,0 +1,39 @@
+/* Brik UI — design tokens · v1 · 2026-10-10 */
+:root{
+  /* Brand */
+  --brik-purple:#49419A; --brik-purple-pressed:#3A3480; --brik-purple-soft:#6562AC; --brik-purple-light:#7C77B7;
+  --brik-ocean:#1E94D2; --brik-sky:#2AACE3; --brik-cyan:#33C4F2; --brik-ice:#CDEAF7; --brik-teal:#039ABA;
+  /* Products (accent) */
+  --accent-wifipam:#1E94D2; --accent-brikpos:#49419A; --accent-wififlix:#087D84;
+  --accent:var(--brik-purple); /* override per product / client */
+  /* Neutrals */
+  --ink:#1C1B33; --text-body:#45445E; --text-muted:#6B6B85; --text-placeholder:#9A9AB0;
+  --border:#E4E7F5; --border-strong:#D9DCEA; --surface:#FFFFFF; --surface-mist:#F3F5FE; --backdrop:rgba(28,27,51,.45);
+  /* Semantic */
+  --success:#087D84; --success-bg:#DFF3F1; --warning:#8A5A0F; --warning-bg:#FBF1DC;
+  --danger:#C2410C; --danger-bg:#FBE9E1; --info:#156A96; --info-bg:#E3F3FB;
+  /* Chart series (order matters) */
+  --chart-1:#49419A; --chart-2:#1E94D2; --chart-3:#039ABA; --chart-4:#6562AC; --chart-5:#33C4F2; --chart-6:#CDEAF7;
+  --chart-grid:#E4E7F5; --chart-axis:#C9CCE0;
+  /* Gradients */
+  --gradient-entry:linear-gradient(90deg,#49419A,#7C77B7 45%,#039ABA);
+  --gradient-wifipam:linear-gradient(135deg,#33C4F2,#1E94D2);
+  --gradient-brikpos:linear-gradient(135deg,#6562AC,#49419A);
+  --gradient-wififlix:linear-gradient(135deg,#3FB0C9,#087D84);
+  /* Type */
+  --font:'Inter',system-ui,sans-serif;
+  --text-page-title:600 22px/1.25 var(--font); --text-card-title:600 16px/1.4 var(--font);
+  --text-body-md:400 14px/1.5 var(--font); --text-sm:400 13px/1.5 var(--font);
+  --text-caption:400 12px/1.4 var(--font); --text-label:500 11px/1.4 var(--font); /* + uppercase, .08em */
+  /* Spacing (base 4) */
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px; --space-5:24px; --space-6:32px; --space-7:48px; --space-8:64px;
+  /* Radius — "coin vif": top-left always 0 */
+  --radius-xs:0 4px 4px 4px; --radius-md:0 8px 8px 8px; --radius-lg:0 12px 12px 12px; --radius-pill:0 999px 999px 999px; --radius-round:0 50% 50% 50%;
+  /* Elevation */
+  --shadow-0:0 0 0 1px var(--border);
+  --shadow-1:0 0 0 1px var(--border),0 4px 12px rgba(28,27,51,.08);
+  --shadow-2:0 0 0 1px var(--border),0 16px 40px rgba(28,27,51,.16);
+  /* Sizes */
+  --control-sm:32px; --control-md:40px; --control-lg:48px; --sidebar-w:248px; --topbar-h:72px;
+  --focus-ring:0 0 0 3px #E4E2F5;
+}
